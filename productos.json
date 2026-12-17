@@ -1,0 +1,2066 @@
+[
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A001",
+  "name": "Ángel luminoso",
+  "desc": "Ángel calado con aureola para vela LED.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A002",
+  "name": "Angelitos luminosos",
+  "desc": "Angelitos con soporte para colgar.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A003",
+  "name": "Muñecos de nieve luminosos",
+  "desc": "Muñecos con bufanda, para mesa o colgar.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A004",
+  "name": "Duende portavelas",
+  "desc": "Duende con gorro de estrellas para vela.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A009",
+  "name": "Esfera de nieve luminosa",
+  "desc": "Esfera con escena de invierno y luz.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A005",
+  "name": "Arbolitos luminosos",
+  "desc": "Pinos con estrellitas caladas.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A006",
+  "name": "Reno portavelas",
+  "desc": "Reno calado para vela LED.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A007",
+  "name": "Portavelas reno",
+  "desc": "Renos de temporada en tonos naturales.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Luz de Navidad",
+  "code": "NAV-A008",
+  "name": "Bandeja de casitas",
+  "desc": "Bandeja con ángel y casitas iluminadas.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Duendes y gnomos",
+  "code": "NAV-B001",
+  "name": "Trío navideño tejido",
+  "desc": "Duende, muñeco de nieve y reno con textura tejida.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Duendes y gnomos",
+  "code": "NAV-B002",
+  "name": "Duendes tejidos",
+  "desc": "Par de duendes con gorro tejido.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Duendes y gnomos",
+  "code": "NAV-B003",
+  "name": "Duendes de piernas largas",
+  "desc": "Duendes para sentar en repisas.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Duendes y gnomos",
+  "code": "NAV-B004",
+  "name": "Siluetas de duendes",
+  "desc": "Duendes en silueta para repisa.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Duendes y gnomos",
+  "code": "NAV-B010",
+  "name": "Gnomos enamorados",
+  "desc": "Pareja de gnomos con corazón.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Renos, pinos y más",
+  "code": "NAV-B005",
+  "name": "Renos acanalados",
+  "desc": "Renos estilizados en tonos navideños.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Renos, pinos y más",
+  "code": "NAV-B006",
+  "name": "Renos tejidos",
+  "desc": "Renos con textura de tejido.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Renos, pinos y más",
+  "code": "NAV-B007",
+  "name": "Pinos decorativos",
+  "desc": "Pinos con estrella en varios tamaños.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Renos, pinos y más",
+  "code": "NAV-B008",
+  "name": "Cascanueces",
+  "desc": "Soldados cascanueces decorativos.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Renos, pinos y más",
+  "code": "NAV-B009",
+  "name": "Mini figuras navideñas",
+  "desc": "Santa, reno, muñeco y pino en base.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Nacimientos",
+  "code": "NAV-C001",
+  "name": "Sagrada Familia",
+  "desc": "Figura de una pieza con José, María y el Niño.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Nacimientos",
+  "code": "NAV-C002",
+  "name": "Nacimiento tejido",
+  "desc": "Sagrada Familia con textura tejida.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Nacimientos",
+  "code": "NAV-C003",
+  "name": "Nacimiento en arco",
+  "desc": "Portal con figuras y estrella.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Nacimientos",
+  "code": "NAV-C004",
+  "name": "Nacimiento minimalista",
+  "desc": "Figuras sencillas en tonos suaves.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para el árbol",
+  "code": "NAV-D001",
+  "name": "Estrellas tejidas",
+  "desc": "Estrellas para colgar en el árbol.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para el árbol",
+  "code": "NAV-D002",
+  "name": "Esferas acanaladas",
+  "desc": "Esferas en tonos navideños.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para el árbol",
+  "code": "NAV-D003",
+  "name": "Moño para árbol",
+  "desc": "Moño para colgar.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Mesa navideña",
+  "code": "NAV-E001",
+  "name": "Bota de Santa para cubiertos",
+  "desc": "Bota de Santa que sirve de portacubiertos.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Mesa navideña",
+  "code": "NAV-E002",
+  "name": "Servilleteros navideños",
+  "desc": "Gorro de Santa, corona y reno.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Mesa navideña",
+  "code": "NAV-E003",
+  "name": "Servilleteros de pino y casita",
+  "desc": "Servilleteros calados de temporada.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Mesa navideña",
+  "code": "NAV-E004",
+  "name": "Bandeja villa navideña",
+  "desc": "Bandeja para dulces con pueblito nevado.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Mesa navideña",
+  "code": "NAV-E005",
+  "name": "Pinos con sorpresa",
+  "desc": "Pino que se abre para guardar dulces.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Mesa navideña",
+  "code": "NAV-E006",
+  "name": "Cortadores de galletas",
+  "desc": "Set de cortadores con figuras navideñas.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Mesa navideña",
+  "code": "NAV-E007",
+  "name": "Trineo de equilibrio",
+  "desc": "Juego de apilar piezas sobre un trineo.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para regalar",
+  "code": "NAV-F001",
+  "name": "Calendario de Adviento",
+  "desc": "Chimenea con cajoncitos para cada día de diciembre.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para regalar",
+  "code": "NAV-F002",
+  "name": "Casita de jengibre armable",
+  "desc": "Casita en piezas para armar.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para regalar",
+  "code": "NAV-F003",
+  "name": "Tarjeta casita de jengibre",
+  "desc": "Tarjeta con piezas para armar una casita.",
+  "colors": true
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para regalar",
+  "code": "NAV-F004",
+  "name": "Kit de mini casitas",
+  "desc": "Mini casitas navideñas para armar.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para regalar",
+  "code": "NAV-F005",
+  "name": "Llavero porta gel vaca navideña",
+  "desc": "Vaquita con gorro de Santa que guarda tu gel antibacterial.",
+  "colors": false
+ },
+ {
+  "seccion": "Productos de temporada",
+  "grupo": "Para regalar",
+  "code": "NAV-F007",
+  "name": "Llaveros pollito navideño",
+  "desc": "Pollitos con gorro de Santa, reno o pino y botón clicker.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas",
+  "code": "PZ-01001",
+  "name": "Lámpara texturizada",
+  "desc": "Lámpara de mesa con textura en espiral y luz cálida.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas",
+  "code": "PZ-01002",
+  "name": "Lámpara cilíndrica",
+  "desc": "Pantalla acanalada sobre base de madera.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas",
+  "code": "PZ-01003",
+  "name": "Lámpara esfera",
+  "desc": "Esfera con textura tejida que difumina la luz.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas",
+  "code": "PZ-01004",
+  "name": "Lámpara de ondas",
+  "desc": "Pantalla con relieve ondulado que juega con la luz.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas",
+  "code": "PZ-01005",
+  "name": "Lámpara torcida",
+  "desc": "Diseño geométrico retorcido, ideal para buró o escritorio.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas",
+  "code": "PZ-01039",
+  "name": "Lámpara colgante",
+  "desc": "Pantalla texturizada para colgar del techo.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas hongo y faroles",
+  "code": "PZ-01006",
+  "name": "Lámpara hongo",
+  "desc": "Lámpara de mesa en forma de hongo con luz cálida.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas hongo y faroles",
+  "code": "PZ-01007",
+  "name": "Lámpara hongo moteado",
+  "desc": "Hongo rojo con lunares, ideal para recámara infantil.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas hongo y faroles",
+  "code": "PZ-01040",
+  "name": "Lámpara hongo de lunares",
+  "desc": "Hongo rojo con lunares de color y base redonda.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas hongo y faroles",
+  "code": "PZ-01008",
+  "name": "Hongos luminosos",
+  "desc": "Hongos calados con luz de colores.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas hongo y faroles",
+  "code": "PZ-01009",
+  "name": "Faroles pagoda",
+  "desc": "Faroles estilo oriental para vela LED.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Lámparas hongo y faroles",
+  "code": "PZ-01044",
+  "name": "Dragón dormido luminoso",
+  "desc": "Dragoncito que duerme junto a su fuego de luz LED.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01010",
+  "name": "Portavelas calados",
+  "desc": "Esferas con patrón calado para velas LED.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01011",
+  "name": "Hongos portavelas",
+  "desc": "Hongos calados para vela LED, con argolla para colgar.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01012",
+  "name": "Portavelas gota",
+  "desc": "Silueta alargada en forma de gota para vela LED.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01041",
+  "name": "Portavelas gota grande",
+  "desc": "Gota abierta al frente para vela LED, en blanco o negro.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01042",
+  "name": "Portavelas acanalados",
+  "desc": "Vasitos con textura acanalada para velas de té.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01013",
+  "name": "Portavelas hoja",
+  "desc": "Hoja envolvente que abraza la vela.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01014",
+  "name": "Portavelas con base",
+  "desc": "Vasito texturizado sobre base de patas.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Portavelas",
+  "code": "PZ-01016",
+  "name": "Candelabro de anillos",
+  "desc": "Base minimalista con anillos concéntricos.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01018",
+  "name": "Jarrones bicolor",
+  "desc": "Jarrones con textura rayada en dos tonos.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01019",
+  "name": "Florero alto",
+  "desc": "Florero acanalado para flores frescas o artificiales.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01045",
+  "name": "Jarrón gota acanalado",
+  "desc": "Jarrón de cuello inclinado con textura fina.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01020",
+  "name": "Jarrones abstractos",
+  "desc": "Par de piezas orgánicas que encajan entre sí.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01021",
+  "name": "Maceta bambú",
+  "desc": "Maceta con relieve de cañas de bambú.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01022",
+  "name": "Macetas acanaladas",
+  "desc": "Juego de macetas con base en contraste.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01023",
+  "name": "Set de macetas con charola",
+  "desc": "Tres macetas texturizadas sobre charola.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01024",
+  "name": "Maceta carita feliz",
+  "desc": "Maceta con personaje sonriente.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01025",
+  "name": "Maceta Bulbasaur",
+  "desc": "Maceta con forma del personaje.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01026",
+  "name": "Bonsái decorativo",
+  "desc": "Árbol en flor en maceta miniatura.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Floreros y macetas",
+  "code": "PZ-01046",
+  "name": "Monstera decorativa",
+  "desc": "Planta monstera que nunca se marchita.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Charolas, joyeros y cajas",
+  "code": "PZ-01027",
+  "name": "Charola ondulada",
+  "desc": "Charola con borde ondulado para tocador o baño.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Charolas, joyeros y cajas",
+  "code": "PZ-01028",
+  "name": "Charola nube",
+  "desc": "Charola en forma de nube para joyería.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Charolas, joyeros y cajas",
+  "code": "PZ-01029",
+  "name": "Joyeros de perlas",
+  "desc": "Platitos con borde de perlas para anillos y aretes.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Charolas, joyeros y cajas",
+  "code": "PZ-01030",
+  "name": "Platitos hoja",
+  "desc": "Set de platitos en forma de hoja en tonos pastel.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Charolas, joyeros y cajas",
+  "code": "PZ-01047",
+  "name": "Caja con tapa geométrica",
+  "desc": "Caja redonda con relieve de rombos para guardar detalles.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Charolas, joyeros y cajas",
+  "code": "PZ-01031",
+  "name": "Gorila vaciabolsillos",
+  "desc": "Escultura que sostiene una charola para llaves y monedas.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01032",
+  "name": "Incensario guerrero",
+  "desc": "Porta incienso con figura de guerrero espartano.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01033",
+  "name": "Incensario pescador",
+  "desc": "Porta incienso con pescador en su bote.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01043",
+  "name": "Incensario mago oscuro",
+  "desc": "Porta incienso con figura de mago y charola.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01034",
+  "name": "Incensario Koffing",
+  "desc": "Porta incienso con forma del personaje.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01035",
+  "name": "Caja de pañuelos burbuja",
+  "desc": "Cubre caja de pañuelos con textura de burbujas.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01036",
+  "name": "Caja de pañuelos Hobbiton",
+  "desc": "Cubre caja de pañuelos con casita hobbit.",
+  "colors": false
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01037",
+  "name": "Repisa sakura",
+  "desc": "Repisa de pared con ramas en flor y ganchos.",
+  "colors": true
+ },
+ {
+  "seccion": "Hogar y decoración",
+  "grupo": "Incensarios y detalles",
+  "code": "PZ-01038",
+  "name": "Llavero de pared Mario",
+  "desc": "Tubo con personaje para colgar llaves.",
+  "colors": false
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Posavasos",
+  "code": "PZ-02001",
+  "name": "Posavasos cactus",
+  "desc": "Juego de posavasos que se guarda como un cactus en maceta.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Posavasos",
+  "code": "PZ-02002",
+  "name": "Posavasos monstera",
+  "desc": "Hojas de monstera con base de maceta.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Posavasos",
+  "code": "PZ-02003",
+  "name": "Posavasos barril",
+  "desc": "Posavasos con soporte en forma de barril.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Posavasos",
+  "code": "PZ-02004",
+  "name": "Posavasos tornamesa",
+  "desc": "Posavasos tipo disco de vinil con su tornamesa.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Posavasos",
+  "code": "PZ-02005",
+  "name": "Posavasos taza",
+  "desc": "Set de posavasos que se guarda dentro de una taza.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Posavasos",
+  "code": "PZ-02006",
+  "name": "Posavasos con estuche",
+  "desc": "Posavasos en estuche con mosquetón, para llevar.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02007",
+  "name": "Organizador coffee bar",
+  "desc": "Caja con compartimentos para café y sobres.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02041",
+  "name": "Contenedor para café",
+  "desc": "Contenedor con tapa abatible y cuchara.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02008",
+  "name": "Torre de cápsulas",
+  "desc": "Torre giratoria para cápsulas de café.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02009",
+  "name": "Porta cápsulas y servilletas",
+  "desc": "Organizador vertical junto a la cafetera.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02010",
+  "name": "Organizador de té",
+  "desc": "Dispensador de sobres de té por sabores.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02011",
+  "name": "Exhibidor de té",
+  "desc": "Caja con seis compartimentos para sobres de té.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02040",
+  "name": "Gabinete para té",
+  "desc": "Mueblecito con cajones para sobres de té.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02012",
+  "name": "Pagoda para té",
+  "desc": "Caja giratoria con techo de pagoda.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Café y té",
+  "code": "PZ-02013",
+  "name": "Dispensador de té",
+  "desc": "Dispensador compacto de bolsitas de té.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02014",
+  "name": "Charola giratoria",
+  "desc": "Charola giratoria para especias y frascos.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02015",
+  "name": "Rack para tazas",
+  "desc": "Soporte para colgar tazas y vasos.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02016",
+  "name": "Huevera",
+  "desc": "Canasta calada para huevos.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02017",
+  "name": "Dispensador de huevos",
+  "desc": "Rampa que acomoda y despacha huevos.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02018",
+  "name": "Frutero plátanos",
+  "desc": "Frutero en forma de racimo de plátanos.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02042",
+  "name": "Botanero espiral",
+  "desc": "Tazón para pistaches o semillas con espacio para cáscaras.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02043",
+  "name": "Palilleros acanalados",
+  "desc": "Palilleros con textura para la mesa.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02044",
+  "name": "Palillero cactus",
+  "desc": "Cactus en maceta cuyas espinas son palillos.",
+  "colors": false
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02019",
+  "name": "Portabotellas ondulado",
+  "desc": "Cinta ondulada para acomodar botellas de vino.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Cocina y mesa",
+  "code": "PZ-02020",
+  "name": "Colador",
+  "desc": "Colador redondo para lavar frutas y verduras.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Tarja y limpieza",
+  "code": "PZ-02021",
+  "name": "Organizador de tarja",
+  "desc": "Escurridor con espacio para trapo, cepillo y jabón.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Tarja y limpieza",
+  "code": "PZ-02022",
+  "name": "Porta jabón y esponja",
+  "desc": "Canastilla para tarja con escurridor.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Tarja y limpieza",
+  "code": "PZ-02023",
+  "name": "Escurridor de cubiertos",
+  "desc": "Vaso acanalado con drenaje para cubiertos.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Tarja y limpieza",
+  "code": "PZ-02024",
+  "name": "Portarrollos de cocina",
+  "desc": "Soporte de pie para toallas de papel.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Tarja y limpieza",
+  "code": "PZ-02025",
+  "name": "Contenedor con tapa",
+  "desc": "Contenedor con cuatro compartimentos y tapa.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Clips para bolsas",
+  "code": "PZ-02026",
+  "name": "Clip para bolsas",
+  "desc": "Clip para cerrar bolsas de café o botanas.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Clips para bolsas",
+  "code": "PZ-02027",
+  "name": "Clips de perrito",
+  "desc": "Clips en forma de perrito en colores pastel.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Clips para bolsas",
+  "code": "PZ-02028",
+  "name": "Clip papas fritas",
+  "desc": "Clip con forma de papas a la francesa.",
+  "colors": false
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02029",
+  "name": "Pastillero semanal",
+  "desc": "Pastillero con un compartimento por día.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02030",
+  "name": "Pastillero torre",
+  "desc": "Torre con cajoncitos por día, mañana y noche.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02031",
+  "name": "Pastillero de tiras",
+  "desc": "Tiras semanales con tapa en varios colores.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02032",
+  "name": "Pastillero de cápsulas",
+  "desc": "Cápsulas individuales por día que se unen entre sí.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02033",
+  "name": "Pastillero de bolsillo",
+  "desc": "Pastillero compacto para llevar.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02034",
+  "name": "Pastillero de viaje",
+  "desc": "Estuche con compartimentos deslizables.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02035",
+  "name": "Pastillero slim",
+  "desc": "Estuche delgado para la semana.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pastilleros",
+  "code": "PZ-02036",
+  "name": "Pastillero plegable",
+  "desc": "Pastillero que se dobla para guardar en la bolsa.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pilas y piezas",
+  "code": "PZ-02037",
+  "name": "Organizador de pilas",
+  "desc": "Caja con dispensador para pilas AA y AAA.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pilas y piezas",
+  "code": "PZ-02038",
+  "name": "Dispensador de pilas",
+  "desc": "Dispensador vertical de pilas para pared o cajón.",
+  "colors": true
+ },
+ {
+  "seccion": "Organización y cocina",
+  "grupo": "Pilas y piezas",
+  "code": "PZ-02039",
+  "name": "Organizador de piezas",
+  "desc": "Caja con divisiones para tornillos y piezas pequeñas.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Audífonos",
+  "code": "PZ-03001",
+  "name": "Soporte para audífonos",
+  "desc": "Base minimalista para audífonos de diadema.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Audífonos",
+  "code": "PZ-03002",
+  "name": "Soporte cactus",
+  "desc": "Cactus que sostiene audífonos y reloj.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Audífonos",
+  "code": "PZ-03003",
+  "name": "Soporte busto para audífonos",
+  "desc": "Busto de personaje que sostiene audífonos.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Celular y laptop",
+  "code": "PZ-03004",
+  "name": "Soporte de celular",
+  "desc": "Base ondulada para celular en el escritorio.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Celular y laptop",
+  "code": "PZ-03005",
+  "name": "Base celular y audífonos",
+  "desc": "Soporte combinado para celular y estuche de audífonos.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Celular y laptop",
+  "code": "PZ-03006",
+  "name": "Soporte vertical para laptop",
+  "desc": "Base ondulada para guardar la laptop de pie.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Celular y laptop",
+  "code": "PZ-03015",
+  "name": "Soporte de celular dragón",
+  "desc": "Dragoncito que sostiene tu celular.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Celular y laptop",
+  "code": "PZ-03016",
+  "name": "Soporte plegable para celular",
+  "desc": "Soporte que se dobla y cabe en el llavero; varios tamaños.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Cables",
+  "code": "PZ-03007",
+  "name": "Organizador de cables",
+  "desc": "Carrete para enrollar y guardar cables.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Cables",
+  "code": "PZ-03008",
+  "name": "Clips para cables",
+  "desc": "Sujetadores para mantener los cables enrollados.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Videojuegos",
+  "code": "PZ-03009",
+  "name": "Soporte de control sombrero",
+  "desc": "Base para control con sombrero de paja.",
+  "colors": false
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Videojuegos",
+  "code": "PZ-03010",
+  "name": "Estuche pokébola",
+  "desc": "Pokébola que guarda cartuchos de juego.",
+  "colors": false
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Videojuegos",
+  "code": "PZ-03011",
+  "name": "Estuche bloque ?",
+  "desc": "Bloque de Mario para guardar cartuchos.",
+  "colors": false
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Videojuegos",
+  "code": "PZ-03012",
+  "name": "Organizador bloque ?",
+  "desc": "Porta cartuchos con bloque de Mario.",
+  "colors": false
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Videojuegos",
+  "code": "PZ-03013",
+  "name": "Estuche para cartuchos",
+  "desc": "Estuche con logo de consola para juegos.",
+  "colors": true
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Videojuegos",
+  "code": "PZ-03014",
+  "name": "Base decorativa Mario",
+  "desc": "Escenario de Mario para la base de la consola.",
+  "colors": false
+ },
+ {
+  "seccion": "Soportes y accesorios tech",
+  "grupo": "Videojuegos",
+  "code": "PZ-03017",
+  "name": "Librero para consola",
+  "desc": "Librero miniatura que viste la base de la consola.",
+  "colors": false
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04001",
+  "name": "Organizador de escritorio",
+  "desc": "Organizador con espacios para plumas, notas y clips.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04002",
+  "name": "Organizador modular",
+  "desc": "Módulos que se ensamblan entre sí.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04003",
+  "name": "Organizador con base para celular",
+  "desc": "Portalápices, charola y soporte para celular en una pieza.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04004",
+  "name": "Organizador panda",
+  "desc": "Portalápices con charola y panda decorativo.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04005",
+  "name": "Charolas panda",
+  "desc": "Charolitas de panda para clips, lentes o llaves.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04006",
+  "name": "Estuche para lápices",
+  "desc": "Estuche rígido con tapa texturizada.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04007",
+  "name": "Repisa bajo monitor",
+  "desc": "Cajón que se sujeta debajo del monitor.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Organizadores",
+  "code": "PZ-04008",
+  "name": "Revistero",
+  "desc": "Organizador vertical para libretas y carpetas.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Portalápices y figuras",
+  "code": "PZ-04009",
+  "name": "Portalápices búho",
+  "desc": "Búhos en varios colores para plumas y pinceles.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Portalápices y figuras",
+  "code": "PZ-04010",
+  "name": "Portalápices pokébola",
+  "desc": "Pokébolas para plumas y lápices.",
+  "colors": false
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Portalápices y figuras",
+  "code": "PZ-04011",
+  "name": "Portaplumas ninja",
+  "desc": "Figura de ninja que sostiene una pluma.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Portalápices y figuras",
+  "code": "PZ-04012",
+  "name": "Calavera porta lentes",
+  "desc": "Calavera donde descansan tus lentes.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Portalápices y figuras",
+  "code": "PZ-04013",
+  "name": "Vaciabolsillos salchicha",
+  "desc": "Perro salchicha con charola para llaves.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Portalápices y figuras",
+  "code": "PZ-04014",
+  "name": "Portavasos de esqueleto",
+  "desc": "Manos de esqueleto que se sujetan al escritorio.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Libros",
+  "code": "PZ-04015",
+  "name": "Sujetalibros samurái",
+  "desc": "Silueta de samurái que sostiene tus libros.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Libros",
+  "code": "PZ-04016",
+  "name": "Sujetalibros mago",
+  "desc": "Relieve de mago entre los libros.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Libros",
+  "code": "PZ-04017",
+  "name": "Sujetalibros Gollum",
+  "desc": "Relieve del personaje entre los libros.",
+  "colors": true
+ },
+ {
+  "seccion": "Escritorio y oficina",
+  "grupo": "Libros",
+  "code": "PZ-04018",
+  "name": "Separadores Snoopy",
+  "desc": "Separadores de libro con personajes.",
+  "colors": false
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Con nombre",
+  "code": "PZ-05002",
+  "name": "Lápices con nombre",
+  "desc": "Nombre decorativo para colocar en lápices.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Con nombre",
+  "code": "PZ-05003",
+  "name": "Organizador con nombre",
+  "desc": "Organizador de escritorio con nombre al frente.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Con nombre",
+  "code": "PZ-05004",
+  "name": "Letra decorativa",
+  "desc": "Inicial con nombre y figuras, ideal para recámara.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Con nombre",
+  "code": "PZ-05005",
+  "name": "Portaplumas profesión",
+  "desc": "Portaplumas con figura de profesión y placa con nombre.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Con nombre",
+  "code": "PZ-05020",
+  "name": "Charola con nombres",
+  "desc": "Charola nube con nombres en letras de colores.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Con nombre",
+  "code": "PZ-05007",
+  "name": "Cajita diente de leche",
+  "desc": "Cajita en forma de diente para guardar recuerdos.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Estuches y botellitas",
+  "code": "PZ-05017",
+  "name": "Estuche sardina",
+  "desc": "Estuche en forma de lata de sardinas.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Estuches y botellitas",
+  "code": "PZ-05026",
+  "name": "Botellitas de viaje",
+  "desc": "Botellas con relieve floral para shampoo y crema.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Para negocio",
+  "code": "PZ-05018",
+  "name": "Placa para negocio",
+  "desc": "Letrero de mostrador con logo y códigos QR.",
+  "colors": true
+ },
+ {
+  "seccion": "Regalos personalizados",
+  "grupo": "Para negocio",
+  "code": "PZ-05019",
+  "name": "Display de redes sociales",
+  "desc": "Placa con códigos QR para tus redes.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Toppers y números",
+  "code": "PZ-06001",
+  "name": "Topper Happy Birthday",
+  "desc": "Topper de pastel con letras y corazones.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Toppers y números",
+  "code": "PZ-06002",
+  "name": "Topper de número",
+  "desc": "Número de cumpleaños con corona y frase.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Toppers y números",
+  "code": "PZ-06003",
+  "name": "Topper Primera Comunión",
+  "desc": "Topper con corona de hojas y paloma.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Toppers y números",
+  "code": "PZ-06004",
+  "name": "Toppers baby shower",
+  "desc": "Set de toppers con figuras de bebé.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Toppers y números",
+  "code": "PZ-06005",
+  "name": "Número para XV años",
+  "desc": "Número decorativo para mesa o pastel.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Ángeles",
+  "code": "PZ-06006",
+  "name": "Ángel con nombre",
+  "desc": "Ángel con base personalizada con nombre y fecha.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Ángeles",
+  "code": "PZ-06007",
+  "name": "Angelita",
+  "desc": "Figura de ángel para bautizo o comunión.",
+  "colors": true
+ },
+ {
+  "seccion": "Eventos y recuerdos",
+  "grupo": "Ángeles",
+  "code": "PZ-06008",
+  "name": "Angelito de bautizo",
+  "desc": "Angelito con base para nombre y fecha.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Juegos de mesa",
+  "code": "PZ-07001",
+  "name": "Gato vs. ratón",
+  "desc": "Gato con ratones y quesos para jugar gato.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Juegos de mesa",
+  "code": "PZ-07039",
+  "name": "Gato hongos vs. bellotas",
+  "desc": "Tablero de tronco con hongos y bellotas.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Juegos de mesa",
+  "code": "PZ-07002",
+  "name": "Gato de viaje",
+  "desc": "Juego de gato con caja para llevar.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Juegos de mesa",
+  "code": "PZ-07003",
+  "name": "Batalla naval",
+  "desc": "Juego de batalla naval en estuche.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Juegos de mesa",
+  "code": "PZ-07004",
+  "name": "Juego del ahorcado",
+  "desc": "Tablero con letras para jugar ahorcado.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Juegos de mesa",
+  "code": "PZ-07005",
+  "name": "Atrapa zanahorias",
+  "desc": "Juego de memoria con zanahorias.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Juegos de mesa",
+  "code": "PZ-07034",
+  "name": "Juego de muros",
+  "desc": "Juego de estrategia con fichas y muros.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Ajedrez",
+  "code": "PZ-07006",
+  "name": "Ajedrez clásico",
+  "desc": "Tablero y piezas de ajedrez.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Ajedrez",
+  "code": "PZ-07007",
+  "name": "Ajedrez medieval",
+  "desc": "Piezas de ajedrez con estilo medieval.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Ajedrez",
+  "code": "PZ-07008",
+  "name": "Ajedrez perros vs. gatos",
+  "desc": "Piezas de ajedrez con perros y gatos.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Ajedrez",
+  "code": "PZ-07015",
+  "name": "Ajedrez de viaje",
+  "desc": "Estuche cilíndrico que guarda el tablero y las piezas.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Rompecabezas",
+  "code": "PZ-07035",
+  "name": "Rompecabezas luna",
+  "desc": "Luna con cráteres en piezas.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Rompecabezas",
+  "code": "PZ-07036",
+  "name": "Rompecabezas imposible",
+  "desc": "Piezas iguales que retan a cualquiera.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Rompecabezas",
+  "code": "PZ-07037",
+  "name": "Rompecabezas de figuras",
+  "desc": "Cientos de piecitas en un cuadro.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Rompecabezas",
+  "code": "PZ-07038",
+  "name": "Cubo tetris",
+  "desc": "Cubo armable con piezas de tetris.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Articulados y más",
+  "code": "PZ-07010",
+  "name": "Verduritas articuladas",
+  "desc": "Colección de verduras con patitas.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Articulados y más",
+  "code": "PZ-07014",
+  "name": "Juguete en espiral",
+  "desc": "Pieza articulada en espiral para jugar con las manos.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Articulados y más",
+  "code": "PZ-07016",
+  "name": "Casita pista de canicas",
+  "desc": "Casita con pista para canicas.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07026",
+  "name": "Pikachu disfraz Charizard",
+  "desc": "Figura de Pikachu con disfraz.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07027",
+  "name": "Pikachu Mario",
+  "desc": "Figura de Pikachu vestido de Mario.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07028",
+  "name": "Yoshi tejido",
+  "desc": "Figura de Yoshi con textura tejida.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07029",
+  "name": "Squirtle porta vaso",
+  "desc": "Figura que sostiene un vaso.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07030",
+  "name": "Squirtle de escritorio",
+  "desc": "Figura del personaje para escritorio.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07040",
+  "name": "Silvestre bebé",
+  "desc": "Figura del gatito con pañal.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07031",
+  "name": "Gollum asomado",
+  "desc": "Figura que se asoma por el borde de un mueble.",
+  "colors": true
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07032",
+  "name": "Anillo único con base",
+  "desc": "Réplica del anillo con base.",
+  "colors": false
+ },
+ {
+  "seccion": "Juguetes y coleccionables",
+  "grupo": "Figuras de personajes",
+  "code": "PZ-07033",
+  "name": "Sombrero seleccionador",
+  "desc": "Sombrero del personaje sobre base.",
+  "colors": true
+ },
+ {
+  "seccion": "Mascotas",
+  "grupo": "Comederos",
+  "code": "PZ-08001",
+  "name": "Plato elevado",
+  "desc": "Base acanalada para plato de acero.",
+  "colors": true
+ },
+ {
+  "seccion": "Mascotas",
+  "grupo": "Comederos",
+  "code": "PZ-08002",
+  "name": "Platos con nombre",
+  "desc": "Bases para plato personalizadas con el nombre de tu mascota.",
+  "colors": true
+ },
+ {
+  "seccion": "Mascotas",
+  "grupo": "Comederos",
+  "code": "PZ-08003",
+  "name": "Comedero alto con nombre",
+  "desc": "Base elevada con nombre para plato de acero.",
+  "colors": true
+ },
+ {
+  "seccion": "Mascotas",
+  "grupo": "Comederos",
+  "code": "PZ-08004",
+  "name": "Comedero bicolor",
+  "desc": "Base en dos tonos con nombre grabado.",
+  "colors": true
+ },
+ {
+  "seccion": "Mascotas",
+  "grupo": "Identificación",
+  "code": "PZ-08005",
+  "name": "Placas de identificación",
+  "desc": "Placas en forma de hueso con nombre.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Con nombre",
+  "code": "PZ-10001",
+  "name": "Llaveros con nombre",
+  "desc": "Nombre en letra script con figura a elegir.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Con nombre",
+  "code": "PZ-10002",
+  "name": "Llavero de letras",
+  "desc": "Nombre en cuentas de letras con cadena.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Con nombre",
+  "code": "PZ-10003",
+  "name": "Llavero flor con estuche",
+  "desc": "Llavero con nombre y estuche texturizado.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Con nombre",
+  "code": "PZ-10004",
+  "name": "Estuche redondo con nombre",
+  "desc": "Estuchito con tapa personalizada y llavero.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Con nombre",
+  "code": "PZ-10005",
+  "name": "Llavero inicial con estuche",
+  "desc": "Inicial con estuchito redondo para guardar detalles.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Recuerdos para eventos",
+  "code": "PZ-10006",
+  "name": "Llaveros recuerdo de bebé",
+  "desc": "Llaveros con nombre y fecha para bautizo o baby shower.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Recuerdos para eventos",
+  "code": "PZ-10007",
+  "name": "Llavero recuerdo con fecha",
+  "desc": "Nombre, fecha y figura a elegir.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Recuerdos para eventos",
+  "code": "PZ-10008",
+  "name": "Abrelatas recuerdo de boda",
+  "desc": "Llavero abrelatas con nombres y fecha.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Abrelatas",
+  "code": "PZ-10009",
+  "name": "Abrelatas mariposa",
+  "desc": "Llavero que abre latas sin dañar uñas.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Abrelatas",
+  "code": "PZ-10010",
+  "name": "Abrelatas flor",
+  "desc": "Llavero de flor que abre latas sin dañar uñas.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Abrelatas",
+  "code": "PZ-10011",
+  "name": "Abrelatas con texto",
+  "desc": "Abrelatas con frase o nombre personalizado.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Abrelatas",
+  "code": "PZ-10012",
+  "name": "Abrelatas uniforme",
+  "desc": "Abrelatas con forma de uniforme médico.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Estuche",
+  "code": "PZ-10013",
+  "name": "Llavero pastillero",
+  "desc": "Pastillero con textura floral que va en tus llaves.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Estuche",
+  "code": "PZ-10014",
+  "name": "Llavero porta bálsamo",
+  "desc": "Funda con llavero para bálsamo labial.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Estuche",
+  "code": "PZ-10015",
+  "name": "Llavero estuche texturizado",
+  "desc": "Estuche cilíndrico para colgar en la bolsa.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Estuche",
+  "code": "PZ-10016",
+  "name": "Set de llaveros estuche",
+  "desc": "Colección de estuchitos para llevar en el llavero.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Estuche",
+  "code": "PZ-10017",
+  "name": "Llavero porta anillos",
+  "desc": "Estuche floral con llavero para guardar anillos.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Estuche",
+  "code": "PZ-10018",
+  "name": "Llavero tortuga estuche",
+  "desc": "Tortuguita cuyo caparazón se abre.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Decorativos",
+  "code": "PZ-10019",
+  "name": "Llaveros de moño",
+  "desc": "Moños en colores pastel para la bolsa o las llaves.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Decorativos",
+  "code": "PZ-10020",
+  "name": "Llavero flor",
+  "desc": "Flor de dos tonos para el llavero.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Decorativos",
+  "code": "PZ-10021",
+  "name": "Llaveros avioncito",
+  "desc": "Avioncitos de papel en colores.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Decorativos",
+  "code": "PZ-10022",
+  "name": "Llavero elefante tejido",
+  "desc": "Elefantito con textura tejida.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Decorativos",
+  "code": "PZ-10023",
+  "name": "Llavero pollito",
+  "desc": "Pollito redondo para tus llaves.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Decorativos",
+  "code": "PZ-10024",
+  "name": "Llaveros fantasmita",
+  "desc": "Fantasmitas que brillan en la oscuridad.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Fidget (con botón)",
+  "code": "PZ-10025",
+  "name": "Llaveros hongo fidget",
+  "desc": "Hongos con botón clicker.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Fidget (con botón)",
+  "code": "PZ-10026",
+  "name": "Llaveros gatito fidget",
+  "desc": "Gatitos con botón clicker.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Fidget (con botón)",
+  "code": "PZ-10027",
+  "name": "Llaveros dragón en huevo",
+  "desc": "Dragoncitos que salen del huevo al presionarlos.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Fidget (con botón)",
+  "code": "PZ-10028",
+  "name": "Llaveros girasol fidget",
+  "desc": "Girasoles con botón clicker.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Fidget (con botón)",
+  "code": "PZ-10029",
+  "name": "Llaveros tortuga fidget",
+  "desc": "Tortugas con caparazón de fruta.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Fidget (con botón)",
+  "code": "PZ-10030",
+  "name": "Erizo fidget",
+  "desc": "Llavero de erizo con botón clicker.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Fidget (con botón)",
+  "code": "PZ-10031",
+  "name": "Llavero galleta",
+  "desc": "Galleta con botón clicker.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Articulados",
+  "code": "PZ-10032",
+  "name": "Llavero zorro articulado",
+  "desc": "Zorrito flexible para colgar.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Articulados",
+  "code": "PZ-10033",
+  "name": "Llavero perrito articulado",
+  "desc": "Perrito flexible para colgar.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Articulados",
+  "code": "PZ-10034",
+  "name": "Llavero mapache articulado",
+  "desc": "Mapache flexible para colgar.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Articulados",
+  "code": "PZ-10035",
+  "name": "Tiburones articulados",
+  "desc": "Tiburoncitos flexibles para escritorio o llavero.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Articulados",
+  "code": "PZ-10036",
+  "name": "Medusa articulada",
+  "desc": "Medusa con tentáculos flexibles.",
+  "colors": true
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Articulados",
+  "code": "PZ-10037",
+  "name": "Llavero elote",
+  "desc": "Elote articulado para colgar en la bolsa.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Articulados",
+  "code": "PZ-10038",
+  "name": "Llavero lechuga",
+  "desc": "Lechuga articulada para colgar en la bolsa.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Personajes",
+  "code": "PZ-10039",
+  "name": "Llaveros pokébola",
+  "desc": "Pokébolas para tus llaves.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Personajes",
+  "code": "PZ-10040",
+  "name": "Llaveros Cubone",
+  "desc": "Cráneos del personaje en llavero.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Personajes",
+  "code": "PZ-10041",
+  "name": "Llaveros hongo Mario",
+  "desc": "Hongos de colores en llavero.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Personajes",
+  "code": "PZ-10042",
+  "name": "Llaveros Mario Bros",
+  "desc": "Hongos, tubos, bloques y estrellas.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Personajes",
+  "code": "PZ-10043",
+  "name": "Llavero Yoshi",
+  "desc": "Yoshi con textura tejida en llavero.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Personajes",
+  "code": "PZ-10044",
+  "name": "Llavero Luffy",
+  "desc": "Cabeza del personaje con sombrero de paja.",
+  "colors": false
+ },
+ {
+  "seccion": "Llaveros",
+  "grupo": "Personajes",
+  "code": "PZ-10045",
+  "name": "Llaveros sombreros anime",
+  "desc": "Sombreros de personajes en llavero.",
+  "colors": false
+ }
+]
